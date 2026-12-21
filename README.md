@@ -1,16 +1,44 @@
-## Hi there 👋
+👋 Hi, I'm Asma Begum!
 
-<!--
-**asmabegum22/asmabegum22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Full Stack Developer | BE CSE Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a passionate Computer Science Engineering student who enjoys building useful, innovative, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🎓 BE Computer Science Engineering Student
+- 💻 Interested in Full Stack Web Development
+- 🌱 Currently learning Java, Angular, Python & FastAPI
+- 🤖 Interested in AI-powered applications
+- 🎯 Goal: Become a skilled Full Stack Developer
+
+🛠️ Technical Skills
+
+Frontend: HTML, CSS, JavaScript, Angular
+
+Backend: Java, Python, FastAPI
+
+Database: PostgreSQL
+
+Tools: Git, GitHub, VS Code
+
+📌 Featured Projects
+
+- CivicPulse AI – AI-powered citizen grievance and community intelligence platform.
+- CampusFind AI – AI-based campus lost-and-found platform.
+- BuildTrack – Construction project management system.
+- NOVAMART AI – Smart shopping e-commerce website.
+
+🏆 Certifications & Learning
+
+- NPTEL Programming in Java – Top 1%
+- Infosys Angular Web Developer Certification
+- Infosys Springboard Virtual Internship
+
+📫 Connect With Me
+
+- GitHub: "@asmabegum22" (https://github.com/asmabegum22)
+
+---
+
+✨ Learning, building, and improving every day!
