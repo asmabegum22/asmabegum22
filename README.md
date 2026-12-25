@@ -34,6 +34,8 @@ Tools: Git, GitHub, VS Code
 - NPTEL Programming in Java – Top 1%
 - Infosys Angular Web Developer Certification
 - Infosys Springboard Virtual Internship
+- InAmigos Foundation AI Web Development Internship
+- Swynex Technologies Frontend Development Internship
 
 📫 Connect With Me
 
